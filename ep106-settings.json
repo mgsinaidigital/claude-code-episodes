@@ -1,0 +1,24 @@
+{
+  "claudeMdExcludes": [
+    "**/packages/web/**"
+  ],
+  "permissions": {
+    "deny": [
+      "Read(./**/dist/**/*)",
+      "Read(./**/build/**/*)",
+      "Read(./**/*.generated.*)",
+      "Read(./**/vendor/**/*)"
+    ],
+    "additionalDirectories": [
+      "../shared",
+      "../web"
+    ]
+  },
+  "worktree": {
+    "sparsePaths": [
+      ".claude",
+      "packages/api",
+      "packages/shared"
+    ]
+  }
+}
