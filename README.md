@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | ١٠٤ | أوضاع الصلاحيات | [ep104-settings.json](ep104-settings.json) — [الشرح](ep104-permission-modes.md) |
 | ١٠٥ | شاشة كل الجلسات | [ep105-agent-view.md](ep105-agent-view.md) |
+| ١٠٦ | مشروع كبير | [ep106-settings.json](ep106-settings.json) — [الشرح](ep106-large-codebases.md) |
 
 ## إزاي تستخدم الملف
 
