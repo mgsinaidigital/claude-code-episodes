@@ -8,6 +8,7 @@
 | ١٠٥ | شاشة كل الجلسات | [ep105-agent-view.md](ep105-agent-view.md) |
 | ١٠٦ | مشروع كبير | [ep106-settings.json](ep106-settings.json) — [الشرح](ep106-large-codebases.md) |
 | ١١٠ | بيئة واحدة لكل الفريق | [ep110-devcontainer.json](ep110-devcontainer.json) — [الشرح](ep110-devcontainer.md) |
+| ١١١ | كلود جوّه جيتبيس | [ep111-gitlab-ci.yml](ep111-gitlab-ci.yml) — [الشرح](ep111-gitlab-ci.md) |
 
 ## إزاي تستخدم الملف
 
